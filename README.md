@@ -1,4 +1,4 @@
-# AWS-EC2-RDS-WebApp-Project
+Deployed a full web + database architecture on Amazon Web Services (AWS)
 # AWS EC2 + RDS WebApp Project
 
 This project demonstrates how to deploy a simple PHP web application on an Amazon EC2 Linux instance and connect it to an Amazon RDS MySQL database.
