@@ -25,6 +25,10 @@ EC2 (Web Server) <--> RDS (Database Server)
 <img width="794" height="201" alt="image" src="https://github.com/user-attachments/assets/b105f54f-f174-4f73-8b8a-9237cb71f714" />
 <img width="1910" height="820" alt="image" src="https://github.com/user-attachments/assets/b8a21e7a-839c-4e82-bf43-279d2f4bb924" />
 <img width="1919" height="395" alt="image" src="https://github.com/user-attachments/assets/9dea003c-2f9d-4784-8793-0052fa65588e" />
+<img width="893" height="414" alt="image" src="https://github.com/user-attachments/assets/554d5ddd-562d-4b97-8ed2-79f16df1bb66" />
+<img width="813" height="510" alt="image" src="https://github.com/user-attachments/assets/b731760f-358c-4a97-82ea-10d36d2eeb5d" />
+
+
 
 
 
